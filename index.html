@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彭柯宇 - 个人介绍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#about">关于我</a></li>
+            <li><a href="#core-info">核心信息</a></li>
+            <li><a href="#advanced-info">进阶信息</a></li>
+            <li><a href="#personal-info">个性化补充</a></li>
+            <li><a href="#contact">联系方式</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <header class="header" id="about">
+            <div class="avatar-container">
+                <img src="avatar.png" alt="彭柯宇" class="avatar">
+            </div>
+            <h1>彭柯宇</h1>
+            <p class="nickname">桂盈楼</p>
+            <p class="intro">电子科技大学成都学院软件工程专业大二学生，前端开发学习者，考研备考中，致力于成为全栈开发工程师。</p>
+            <div class="tags">
+                <span class="tag">电子科技大学成都学院</span>
+                <span class="tag">软件工程专业</span>
+                <span class="tag">前端开发学习者</span>
+                <span class="tag">考研备考中</span>
+            </div>
+        </header>
+
+        <section class="core-info" id="core-info">
+            <h2>核心必备信息</h2>
+            <div class="info-item">
+                <h3>校园背景</h3>
+                <p>电子科技大学成都学院计算机科学与技术学院软件工程专业</p>
+                <p>2022级，预计2028年毕业 | 本科学历</p>
+            </div>
+            <div class="info-item">
+                <h3>专业技能</h3>
+                <div class="skills">
+                    <div class="skill-category">
+                        <h4>技术类</h4>
+                        <ul>
+                            <li>Python <span class="skill-level">熟练</span></li>
+                            <li>Java <span class="skill-level">掌握</span></li>
+                            <li>C++ <span class="skill-level">掌握</span></li>
+                            <li>Blender <span class="skill-level">掌握</span></li>
+                            <li>Maya建模 <span class="skill-level">掌握</span></li>
+                            <li>HTML/CSS <span class="skill-level">了解</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>非技术类</h4>
+                        <ul>
+                            <li>文案写作</li>
+                            <li>英语口语</li>
+                            <li>数据分析</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="info-item">
+                <h3>核心课程</h3>
+                <p>数据结构 80+ | Java 80+</p>
+            </div>
+            <div class="info-item" id="contact">
+                <h3>联系方式</h3>
+                <p>邮箱：1218629328@qq.com</p>
+                <p>微信：13880918794（仅交流学习）</p>
+                <p>QQ：1218629328</p>
+            </div>
+        </section>
+
+        <section class="advanced-info" id="advanced-info">
+            <h2>进阶加分信息</h2>
+            <div class="info-item">
+                <h3>校园实践/经历</h3>
+                <div class="experience">
+                    <div class="exp-item">
+                        <h4>学生工作</h4>
+                        <p>计算机学院学生会心教部部长 | 2024-2025</p>
+                        <p>班级学习委员 | 2024-2025</p>
+                    </div>
+                    <div class="exp-item">
+                        <h4>实习经历</h4>
+                        <p>海滨城公司营销部实习生 | 2024.07-2024.09</p>
+                        <p>负责用户回访和用户引导</p>
+                    </div>
+                    <div class="exp-item">
+                        <h4>校园项目</h4>
+                        <p>课程设计：图书管理系统</p>
+                        <p>技术栈：Java+MySQL | 负责后端接口开发</p>
+                    </div>
+                </div>
+            </div>
+            <div class="info-item">
+                <h3>竞赛/获奖成果</h3>
+                <ul class="awards">
+                    <li>大学生财经素养大赛一等奖</li>
+                    <li>大学生数据分析大赛优秀奖</li>
+                    <li>Modelscope人工智能工程师证书</li>
+                    <li>浪潮信息大模型开发工程师证书</li>
+                    <li>ISO英语口语证书</li>
+                </ul>
+            </div>
+            <div class="info-item">
+                <h3>学习计划</h3>
+                <p>正在学习Maya以及Blender建模</p>
+                <p>计划：2027年熟练掌握</p>
+            </div>
+        </section>
+
+        <section class="personal-info" id="personal-info">
+            <h2>个性化补充</h2>
+            <div class="info-item">
+                <h3>学习感悟</h3>
+                <p>课堂之外也需成长</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 彭柯宇 - 个人介绍</p>
+        </footer>
+    </div>
+    <script>
+        // 滚动动画效果
+        function handleScroll() {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                if (sectionTop < windowHeight * 0.8) {
+                    section.classList.add('visible');
+                }
+            });
+        }
+
+        // 导航栏滚动效果
+        function handleNavScroll() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
+                navbar.style.padding = '10px 0';
+            } else {
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+                navbar.style.padding = '15px 0';
+            }
+        }
+
+        // 平滑滚动
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                targetElement.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // 初始化
+        window.addEventListener('scroll', handleScroll);
+        window.addEventListener('scroll', handleNavScroll);
+        window.addEventListener('load', handleScroll);
+    </script>
+</body>
+</html>
